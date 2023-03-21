@@ -2,3 +2,5 @@ Are you a fan of Legos and would you like to have a virtual store that exclusive
 
 # Diagram of classes
 ![LegoStoreTISW](https://user-images.githubusercontent.com/54194477/226605642-2a8725fe-e1ea-43cc-abb8-0ed3d8157680.jpg)
+
+# Architecture 
