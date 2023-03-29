@@ -1,9 +1,9 @@
-- Creador de caracteres
-- Filtro de items
-- Filtro de reviews
-- Manejo de usuarios
-- Paginación de items
-- Generación de orders
-- Visualización de items desde el listado
-- Carrito con los items de la sesión
-- Sección de comentarios por item
+- Character creator
+- Item filter
+- Review filter
+- User management
+- Item pagination
+- Order generation
+- List view of items
+- Cart with session items
+- Item comments section
