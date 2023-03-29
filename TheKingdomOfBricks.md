@@ -43,11 +43,13 @@ Before merge the changes into another branch your changes need to be check by so
 
 **Controllers:**
 - Must be named with suffix 'Controller'.
+- The prefix of the controller will be set depending on the type of user.
 - Avoid defining validations through the file.
 - For all the function return types, create the import sentence.
 
 **Views:**
 - Avoid creating complex logic with PHP code. Instead try to use Blade options.
 - If want to use an asset (img, css, js, etc), bring it on from public folder.
+- Use lang to set plain text in the view.
 
 NOTE: Please run ./vendor/bin/pint before push
