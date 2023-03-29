@@ -7,7 +7,26 @@ A virtual Lego store was built with two types of users, administrator users and 
 ## CLASS DIAGRAM
 ![LegoStoreTISW drawio](https://user-images.githubusercontent.com/54194477/228421205-f8f9f979-9fbf-4356-9041-be46bce01fa2.png)
 ## ARCHITECTURE 
+![Architecture drawio](https://user-images.githubusercontent.com/54194477/228426690-c43354a0-51b5-44e5-b3d0-102d327e0a69.png)
+## WORKFLOW
+![WhatsApp Image 2023-03-17 at 11 19 58 PM](https://user-images.githubusercontent.com/54194477/228426768-32d0ba01-7d28-478c-80a6-6eb7b8b50ea2.jpeg)
 
+To work in this project everyone must folloe gitflow, here is a description:
+Gitflow is a branching model for Git version control system that provides a clear and structured approach to managing code changes and releases in a software development project. The Gitflow model defines a specific workflow that includes different branches, their purposes, and when they should be used.
+
+At a high level, Gitflow consists of two primary branches: master and develop. The master branch is used to store the stable, production-ready code, while the develop branch is used as the main branch for development.
+
+In addition to the primary branches, Gitflow defines several other types of branches, including feature branches, release branches, and hotfix branches.
+
+Feature branches are used for implementing new features or making significant changes to the codebase. These branches are created off of the develop branch and merged back into it once the changes are complete.
+
+Release branches are used for preparing the codebase for a new release. These branches are created off of the develop branch when a release is imminent and are used for bug fixes and other minor changes.
+
+Hotfix branches are used for fixing critical issues in the production code. These branches are created off of the master branch and are merged back into both the master and develop branches once the fix is complete.
+
+Overall, Gitflow is designed to provide a consistent and organized approach to managing the software development process, enabling teams to collaborate effectively, minimize conflicts, and maintain a stable codebase.
+
+Before merge the changes into another branch your changes need to be check by some checkers in the continuous integration, they check if there is another PR of the same branch and close it and if the project works well. An finally, your changes need to be approved by the architect or another person of the team
 ## CODE RULES
 
 **General rules:**
@@ -31,3 +50,4 @@ A virtual Lego store was built with two types of users, administrator users and 
 - Avoid creating complex logic with PHP code. Instead try to use Blade options.
 - If want to use an asset (img, css, js, etc), bring it on from public folder.
 
+NOTE: Please run ./vendor/bin/pint before push
