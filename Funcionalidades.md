@@ -1,3 +1,8 @@
 - Creador de caracteres
 - Filtro de items
 - Filtro de reviews
+- Manejo de usuarios
+- Paginación de items
+- Generación de orders
+- Visualización de items desde el listado
+- Carrito con los items de la sesión
