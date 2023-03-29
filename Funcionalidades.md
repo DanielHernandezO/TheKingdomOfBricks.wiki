@@ -6,3 +6,4 @@
 - Generación de orders
 - Visualización de items desde el listado
 - Carrito con los items de la sesión
+- Sección de comentarios por item
