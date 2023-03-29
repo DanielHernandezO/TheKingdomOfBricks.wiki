@@ -1,0 +1,3 @@
+- Creador de caracteres
+- Filtro de items
+- Filtro de reviews
