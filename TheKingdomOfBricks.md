@@ -7,4 +7,4 @@ A virtual Lego store was built with two types of users, administrator users and 
 ## CLASS DIAGRAM
 ![LegoStoreTISW drawio (1)](https://github.com/DanielHernandezO/TheKingdomOfBricks/assets/54194477/a191bd71-3f5d-4c1c-90af-75b0eadbfdab)
 ## ARCHITECTURE 
-
+![Architecture drawio (1)](https://github.com/DanielHernandezO/TheKingdomOfBricks/assets/54194477/565efe58-dcb5-4b72-8882-70f3c654457a)
