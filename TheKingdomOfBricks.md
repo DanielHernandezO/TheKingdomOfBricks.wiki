@@ -5,6 +5,6 @@ Are you a fan of Legos and would you like to have a virtual store that exclusive
 ## MODEL
 A virtual Lego store was built with two types of users, administrator users and regular users. Regular users will have the ability to shop for different types of Legos, which consist of head, body, and legs, in a shopping cart. The purchase will be validated to ensure the user has sufficient funds to complete the purchase. In addition, a section for "My Purchases" will be available where users can view their purchase history. Finally, each user will have a character associated with them, which will identify them in the profile section. Administrator users will be able to manage reviews (deleting them), items (adding, deleting, and adjusting stock levels), and also have the ability to delete registered users.
 ## CLASS DIAGRAM
-![LegoStoreTISW drawio](https://user-images.githubusercontent.com/54194477/228421205-f8f9f979-9fbf-4356-9041-be46bce01fa2.png)
-## ARCHITECTURE 
 ![LegoStoreTISW drawio (1)](https://github.com/DanielHernandezO/TheKingdomOfBricks/assets/54194477/a191bd71-3f5d-4c1c-90af-75b0eadbfdab)
+## ARCHITECTURE 
+
